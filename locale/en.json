@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Job Radar",
+    "description": "Find jobs that are still open to applications. Choose Job Radar when starting a session, or type /job in any session. It searches the web, opens the original recruitment notices to verify the details, scores your fit with fixed weights, and produces a ranked job table with a per-job analysis. A bundled Python script does the ranking. It never submits an application for you."
+  }
+}
