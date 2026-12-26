@@ -1,0 +1,47 @@
+{
+  "name": "dsh-job-radar",
+  "version": "1.0.0",
+  "description": "Job Radar agent preset for DeepSeek Harness: finds jobs still open to applications, checks the original notices, scores fit, and produces a ranked report.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent-preset",
+    "job-search",
+    "career"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "author": "liuyige-hash (https://github.com/liuyige-hash)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liuyige-hash/dsh-job-radar.git"
+  },
+  "homepage": "https://github.com/liuyige-hash/dsh-job-radar#readme",
+  "bugs": {
+    "url": "https://github.com/liuyige-hash/dsh-job-radar/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "locale",
+    "icon.svg",
+    "skills"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
